@@ -1,0 +1,24 @@
+{
+  "documentId": "FN-000604",
+  "formType": "TRS-6",
+  "status": "incomplete",
+  "confidence": "high",
+  "missingFields": [
+    "Section 1 - Social Security Number"
+  ],
+  "ambiguousFields": [],
+  "notes": "The Section 1 SSN line on page 1 is blank; the SSN appears only in the page 2 header. Section 3 is blank but optional here because Direct Rollover is checked and nothing shows a portion paid directly to the member.",
+  "queue": "Uncompleted Form Queue",
+  "routingReason": "Required fields are blank: Section 1 - Social Security Number.",
+  "bucket": "incomplete",
+  "pages": [
+      "FN-000604-p1.jpg",
+      "FN-000604-p2.jpg"
+    ],
+  "evaluatedAt": "2026-12-02T15:28:36.530Z",
+  "workItem": {
+      "succeeded": true,
+      "contactId": "723867482354",
+      "workItemId": "FN-000604-1796225316999"
+    }
+}

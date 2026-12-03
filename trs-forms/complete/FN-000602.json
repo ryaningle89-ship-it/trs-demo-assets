@@ -1,0 +1,22 @@
+{
+  "documentId": "FN-000602",
+  "formType": "TRS-6",
+  "status": "complete",
+  "confidence": "high",
+  "missingFields": [],
+  "ambiguousFields": [],
+  "notes": "Section 3 Check is marked, so the direct-deposit block is not required; the combined one-line address counts as present, and a PAID stamp overlaps the seal area but the notary state, county, date, printed name and signature are all filled.",
+  "queue": "Complete Form Queue",
+  "routingReason": "Every required field on the TRS-6 checklist is filled.",
+  "bucket": "complete",
+  "pages": [
+        "FN-000602-p1.jpg",
+        "FN-000602-p2.jpg"
+      ],
+  "evaluatedAt": "2026-12-03T23:21:42.291Z",
+  "workItem": {
+        "succeeded": true,
+        "contactId": "724090899703",
+        "workItemId": "FN-000602-1796340102525"
+      }
+}

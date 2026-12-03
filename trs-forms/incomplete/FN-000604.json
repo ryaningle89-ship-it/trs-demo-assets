@@ -1,0 +1,24 @@
+{
+  "documentId": "FN-000604",
+  "formType": "TRS-6",
+  "status": "incomplete",
+  "confidence": "high",
+  "missingFields": [
+    "Section 1 - Social Security Number"
+  ],
+  "ambiguousFields": [],
+  "notes": "The Social Security Number line in Section 1 on page 1 is blank; the number appears only in the page 2 header. Direct Rollover is checked and no Section 3 payment method or direct-deposit fields are required.",
+  "queue": "Uncompleted Form Queue",
+  "routingReason": "Required fields are blank: Section 1 - Social Security Number.",
+  "bucket": "incomplete",
+  "pages": [
+      "FN-000604-p1.jpg",
+      "FN-000604-p2.jpg"
+    ],
+  "evaluatedAt": "2026-12-03T23:27:26.728Z",
+  "workItem": {
+      "succeeded": true,
+      "contactId": "724090901140",
+      "workItemId": "FN-000604-1796340447008"
+    }
+}

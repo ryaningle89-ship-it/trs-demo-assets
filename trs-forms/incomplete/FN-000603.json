@@ -1,0 +1,25 @@
+{
+  "documentId": "FN-000603",
+  "formType": "TRS-6",
+  "status": "incomplete",
+  "confidence": "high",
+  "missingFields": [
+    "Section 2 - Refund election (neither Refund nor Direct Rollover is checked)",
+    "Account Number (required because Direct Deposit is checked)"
+  ],
+  "ambiguousFields": [],
+  "notes": "All other required fields are filled, including the notary block, where the PAID stamp overlaps the seal area but does not affect the other notary fields.",
+  "queue": "Uncompleted Form Queue",
+  "routingReason": "Required fields are blank: Section 2 - Refund election (neither Refund nor Direct Rollover is checked); Account Number (required because Direct Deposit is checked).",
+  "bucket": "incomplete",
+  "pages": [
+      "FN-000603-p1.jpg",
+      "FN-000603-p2.jpg"
+    ],
+  "evaluatedAt": "2026-12-03T20:44:36.786Z",
+  "workItem": {
+      "succeeded": true,
+      "contactId": "724090863335",
+      "workItemId": "FN-000603-1796330677240"
+    }
+}

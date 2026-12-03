@@ -1,46 +1,493 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TRS test documents</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRS form intake</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#12233d;--mute:#5b6b82;--line:#dfe4ec;--bg:#f6f8fb;--navy:#1B365D}
-*{box-sizing:border-box}
-body{margin:0;padding:32px 20px 64px;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
-.wrap{max-width:980px;margin:0 auto}
-h1{font-size:24px;margin:0 0 4px}
-.sub{color:var(--mute);margin:0 0 28px}
-.doc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:14px}
-.doc header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-code{font:600 13px/1 ui-monospace,SFMono-Regular,Menlo,monospace;background:#eef2f8;padding:4px 8px;border-radius:5px}
-.pill{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:20px}
-.pill.ok{background:#e3f3e8;color:#1c6b38}
-.pill.no{background:#fdeaea;color:#9d2626}
-h3{font-size:14px;margin:10px 0 2px;color:var(--navy)}
-p{margin:0;color:var(--mute);font-size:13.5px}
-.pages{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
-.pages img{width:104px;border:1px solid var(--line);border-radius:6px;display:block;background:#fff}
-footer{margin-top:32px;color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
-</style></head><body><div class="wrap">
-<h1>TRS test documents</h1>
-<p class="sub">Sixteen scanned member forms behind the Cognigy completeness demo. The badge is the
-verdict on the TRS manual scoresheet, not the model's answer. Each document ID is what you post to
-the flow.</p>
-<article class="doc"><header><code>FN-000601</code><span class="pill no">incomplete</span></header><h3>TRS-6 &middot; form-trs-6.pdf</h3><p>Blank refund application, nothing filled in</p><div class="pages"><a href="FN-000601-p1.jpg" target="_blank"><img src="FN-000601-p1.jpg" alt="FN-000601-p1.jpg"></a><a href="FN-000601-p2.jpg" target="_blank"><img src="FN-000601-p2.jpg" alt="FN-000601-p2.jpg"></a></div></article>
-<article class="doc"><header><code>FN-000602</code><span class="pill ok">complete</span></header><h3>TRS-6 &middot; form-trs-6.2.pdf</h3><p>Marcus Henderson, refund paid by check</p><div class="pages"><a href="FN-000602-p1.jpg" target="_blank"><img src="FN-000602-p1.jpg" alt="FN-000602-p1.jpg"></a><a href="FN-000602-p2.jpg" target="_blank"><img src="FN-000602-p2.jpg" alt="FN-000602-p2.jpg"></a></div></article>
-<article class="doc"><header><code>FN-000603</code><span class="pill ok">complete</span></header><h3>TRS-6 &middot; form-trs-6.3.pdf</h3><p>David Chen, refund by direct deposit</p><div class="pages"><a href="FN-000603-p1.jpg" target="_blank"><img src="FN-000603-p1.jpg" alt="FN-000603-p1.jpg"></a><a href="FN-000603-p2.jpg" target="_blank"><img src="FN-000603-p2.jpg" alt="FN-000603-p2.jpg"></a></div></article>
-<article class="doc"><header><code>FN-000604</code><span class="pill no">incomplete</span></header><h3>TRS-6 &middot; form-trs-6.4.pdf</h3><p>Sophia Ramirez, direct rollover, member SSN blank</p><div class="pages"><a href="FN-000604-p1.jpg" target="_blank"><img src="FN-000604-p1.jpg" alt="FN-000604-p1.jpg"></a><a href="FN-000604-p2.jpg" target="_blank"><img src="FN-000604-p2.jpg" alt="FN-000604-p2.jpg"></a></div></article>
-<article class="doc"><header><code>FN-001501</code><span class="pill no">incomplete</span></header><h3>TRS-15 &middot; form-trs-15.pdf</h3><p>Blank beneficiary designation</p><div class="pages"><a href="FN-001501-p1.jpg" target="_blank"><img src="FN-001501-p1.jpg" alt="FN-001501-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-001502</code><span class="pill no">incomplete</span></header><h3>TRS-15 &middot; form-trs-15.2.pdf</h3><p>James Carter, primary beneficiary SSN blank</p><div class="pages"><a href="FN-001502-p1.jpg" target="_blank"><img src="FN-001502-p1.jpg" alt="FN-001502-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-001503</code><span class="pill ok">complete</span></header><h3>TRS-15 &middot; form-trs-15.3.pdf</h3><p>Patricia Ramirez, fully completed</p><div class="pages"><a href="FN-001503-p1.jpg" target="_blank"><img src="FN-001503-p1.jpg" alt="FN-001503-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-001504</code><span class="pill no">incomplete</span></header><h3>TRS-15 &middot; form-trs-15.4.pdf</h3><p>Michael Nguyen, member signature blank</p><div class="pages"><a href="FN-001504-p1.jpg" target="_blank"><img src="FN-001504-p1.jpg" alt="FN-001504-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-001801</code><span class="pill no">incomplete</span></header><h3>TRS-18 &middot; form-trs-18.pdf</h3><p>Blank estimate request</p><div class="pages"><a href="FN-001801-p1.jpg" target="_blank"><img src="FN-001801-p1.jpg" alt="FN-001801-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-001802</code><span class="pill ok">complete</span></header><h3>TRS-18 &middot; form-trs-18.2.pdf</h3><p>James Carter, typed entries</p><div class="pages"><a href="FN-001802-p1.jpg" target="_blank"><img src="FN-001802-p1.jpg" alt="FN-001802-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-001803</code><span class="pill ok">complete</span></header><h3>TRS-18 &middot; form-trs-18.3.pdf</h3><p>Michael Nguyen, handwritten entries</p><div class="pages"><a href="FN-001803-p1.jpg" target="_blank"><img src="FN-001803-p1.jpg" alt="FN-001803-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-001804</code><span class="pill no">incomplete</span></header><h3>TRS-18 &middot; form-trs-18.4.pdf</h3><p>Bill Smith, mixed typed and handwritten, signature blank</p><div class="pages"><a href="FN-001804-p1.jpg" target="_blank"><img src="FN-001804-p1.jpg" alt="FN-001804-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-035801</code><span class="pill no">incomplete</span></header><h3>TRS-358 &middot; form-trs-358.pdf</h3><p>Blank change of address</p><div class="pages"><a href="FN-035801-p1.jpg" target="_blank"><img src="FN-035801-p1.jpg" alt="FN-035801-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-035802</code><span class="pill ok">complete</span></header><h3>TRS-358 &middot; form-trs-358.2.pdf</h3><p>Bob Smith, change of address</p><div class="pages"><a href="FN-035802-p1.jpg" target="_blank"><img src="FN-035802-p1.jpg" alt="FN-035802-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-035803</code><span class="pill ok">complete</span></header><h3>TRS-358 &middot; form-trs-358.3.pdf</h3><p>James Carter, change of address</p><div class="pages"><a href="FN-035803-p1.jpg" target="_blank"><img src="FN-035803-p1.jpg" alt="FN-035803-p1.jpg"></a></div></article>
-<article class="doc"><header><code>FN-035804</code><span class="pill no">incomplete</span></header><h3>TRS-358 &middot; form-trs-358.4.pdf</h3><p>Michael Nguyen, SSN blank</p><div class="pages"><a href="FN-035804-p1.jpg" target="_blank"><img src="FN-035804-p1.jpg" alt="FN-035804-p1.jpg"></a></div></article>
-<footer>Serve this folder over HTTPS and set <code>documentBaseUrl</code> in the flow's Config node
-to its URL. The vision model fetches these images directly, so they must be publicly readable.</footer>
-</div></body></html>
+  :root {
+    --ink: #1c2733;
+    --muted: #586474;
+    --paper: #eef1f4;
+    --surface: #ffffff;
+    --line: #d5dbe2;
+    --blue: #1d5a8e;
+    --green: #17683f;
+    --green-bg: #e3f2e9;
+    --amber: #8a5a00;
+    --amber-bg: #fdf0d2;
+    --flag: #9b2c2c;
+    --flag-bg: #fbe7e7;
+    --thumb-shadow: rgba(28, 39, 51, .18);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #e4e9ef;
+      --muted: #9aa6b4;
+      --paper: #151b22;
+      --surface: #1d252e;
+      --line: #313c48;
+      --blue: #7db3e6;
+      --green: #7fd1a3;
+      --green-bg: #183427;
+      --amber: #f0c060;
+      --amber-bg: #3a2e12;
+      --flag: #f2a1a1;
+      --flag-bg: #3d1f1f;
+      --thumb-shadow: rgba(0, 0, 0, .5);
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 15px/1.5 "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  a { color: var(--blue); }
+  a:focus-visible, button:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+    border-radius: 3px;
+  }
+
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 28px 24px 48px; }
+
+  header.top {
+    display: flex; flex-wrap: wrap; gap: 16px 32px;
+    align-items: end; justify-content: space-between;
+    padding-bottom: 20px; border-bottom: 2px solid var(--ink);
+  }
+  h1 { margin: 0; font-size: 30px; line-height: 1.15; font-weight: 700; letter-spacing: -.01em; }
+  .lede { margin: 6px 0 0; color: var(--muted); max-width: 62ch; }
+  .sync { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .sync-text { font-size: 13px; color: var(--muted); text-align: right; max-width: 42ch; }
+  .sync-text b { color: var(--ink); font-weight: 600; }
+  button.refresh {
+    font: 600 14px/1 inherit; font-family: inherit;
+    padding: 10px 16px; border-radius: 6px; cursor: pointer;
+    background: var(--blue); color: var(--surface); border: 0;
+  }
+  button.refresh[disabled] { opacity: .6; cursor: progress; }
+
+  .notice {
+    margin: 18px 0 0; padding: 12px 14px; border-radius: 6px;
+    background: var(--amber-bg); color: var(--ink); border: 1px solid var(--line);
+  }
+  .notice[hidden] { display: none; }
+
+  .trays {
+    display: grid; gap: 20px; margin-top: 24px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+  }
+  @media (max-width: 1080px) { .trays { grid-template-columns: 1fr; } }
+
+  .tray { min-width: 0; }
+  .tray-head {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+    padding: 0 2px 10px; border-bottom: 1px solid var(--line); margin-bottom: 12px;
+  }
+  .tray-head h2 { margin: 0; font-size: 19px; font-weight: 700; }
+  .tray-head .count { font-size: 26px; font-weight: 700; line-height: 1; }
+  .tray-sub { margin: -6px 2px 12px; font-size: 13px; color: var(--muted); }
+  .tray[data-tray="complete"] .count { color: var(--green); }
+  .tray[data-tray="incomplete"] .count { color: var(--amber); }
+  .empty { padding: 18px 2px; color: var(--muted); font-size: 14px; }
+
+  .doc {
+    display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 14px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .doc.moved { animation: filed 2.4s ease-out 1; }
+  @keyframes filed {
+    0% { box-shadow: 0 0 0 3px var(--blue); }
+    100% { box-shadow: 0 0 0 0 transparent; }
+  }
+  @media (prefers-reduced-motion: reduce) { .doc.moved { animation: none; outline: 2px solid var(--blue); } }
+
+  .thumb {
+    display: block; width: 76px; aspect-ratio: 8.5 / 11; overflow: hidden;
+    background: #fff; border-radius: 2px; box-shadow: 0 1px 4px var(--thumb-shadow);
+    transform: rotate(-1.2deg);
+  }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  .doc:nth-child(even) .thumb { transform: rotate(.9deg); }
+
+  .doc-id { font-size: 17px; font-weight: 700; margin: 0; }
+  .doc-form { font-size: 13px; color: var(--muted); margin: 1px 0 6px; }
+  .doc-desc { margin: 0 0 8px; font-size: 14px; }
+  .pages { font-size: 13px; margin: 0 0 10px; display: flex; gap: 12px; flex-wrap: wrap; }
+
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .chip {
+    font-size: 12.5px; font-weight: 600; padding: 3px 9px; border-radius: 999px;
+    border: 1px solid var(--line); color: var(--muted); background: transparent;
+  }
+  .chip.ok { color: var(--green); background: var(--green-bg); border-color: transparent; }
+  .chip.review { color: var(--amber); background: var(--amber-bg); border-color: transparent; }
+  .chip.flag { color: var(--flag); background: var(--flag-bg); border-color: transparent; }
+
+  .missing { margin: 0 0 8px; font-size: 14px; }
+  .missing h3 { font-size: 13px; font-weight: 600; margin: 0 0 2px; color: var(--muted); }
+  .missing ol { margin: 0; padding-left: 20px; }
+  .line { font-size: 13.5px; margin: 0 0 6px; }
+  .line.muted { color: var(--muted); }
+  details { font-size: 13.5px; margin-top: 4px; }
+  summary { cursor: pointer; color: var(--blue); font-weight: 500; }
+  details p { margin: 6px 0 0; color: var(--muted); }
+
+  footer.how {
+    margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line);
+    display: grid; gap: 8px 40px; grid-template-columns: repeat(2, minmax(0, 1fr));
+    font-size: 14px; color: var(--muted);
+  }
+  footer.how h2 { font-size: 15px; color: var(--ink); margin: 0 0 4px; }
+  footer.how p { margin: 0 0 8px; max-width: 64ch; }
+  footer.how dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; }
+  footer.how dt { font-weight: 600; color: var(--ink); }
+  footer.how dd { margin: 0; }
+  @media (max-width: 760px) {
+    footer.how { grid-template-columns: 1fr; }
+    .sync-text { text-align: left; }
+    h1 { font-size: 25px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>TRS form intake</h1>
+      <p class="lede">Sixteen scanned member forms. Forms wait in the inbox until the completeness check reads them, then move to Complete or Needs review. Refresh after each run.</p>
+    </div>
+    <div class="sync">
+      <div class="sync-text" id="syncText">Reading the repository</div>
+      <button class="refresh" id="refreshBtn" type="button">Refresh</button>
+    </div>
+  </header>
+
+  <p class="notice" id="notice" hidden></p>
+
+  <main class="trays" id="trays">
+    <section class="tray" data-tray="inbox" aria-labelledby="h-inbox">
+      <div class="tray-head"><h2 id="h-inbox">Inbox</h2><span class="count" id="c-inbox">–</span></div>
+      <p class="tray-sub">trs-forms, not checked yet</p>
+      <div id="l-inbox"></div>
+    </section>
+    <section class="tray" data-tray="complete" aria-labelledby="h-complete">
+      <div class="tray-head"><h2 id="h-complete">Complete</h2><span class="count" id="c-complete">–</span></div>
+      <p class="tray-sub">trs-forms/complete, goes to the Complete Form Queue</p>
+      <div id="l-complete"></div>
+    </section>
+    <section class="tray" data-tray="incomplete" aria-labelledby="h-incomplete">
+      <div class="tray-head"><h2 id="h-incomplete">Needs review</h2><span class="count" id="c-incomplete">–</span></div>
+      <p class="tray-sub">trs-forms/incomplete, goes to the Uncompleted Form Queue</p>
+      <div id="l-incomplete"></div>
+    </section>
+  </main>
+
+  <footer class="how">
+    <div>
+      <h2>How this page works</h2>
+      <p>It reads the trs-demo-assets repository on GitHub each time you refresh or come back to this tab. A form in a bucket shows the model’s verdict next to the verdict on the TRS manual scoresheet.</p>
+      <p>Only forms the model rates complete with high confidence go to Complete. Everything else goes to a person.</p>
+    </div>
+    <div>
+      <h2>Commands in the Cognigy chat</h2>
+      <dl>
+        <dt>status</dt><dd>Counts in the inbox and each bucket</dd>
+        <dt>run</dt><dd>Checks the next three forms in the inbox and files them</dd>
+        <dt>FN-035803</dt><dd>Checks one form by its ID</dd>
+        <dt>reset</dt><dd>Returns every form to the inbox</dd>
+      </dl>
+    </div>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var OWNER = 'ryaningle89-ship-it';
+  var REPO = 'trs-demo-assets';
+  var BRANCH = 'main';
+  var PATHS = { inbox: 'trs-forms', complete: 'trs-forms/complete', incomplete: 'trs-forms/incomplete' };
+  var API = 'https://api.github.com/repos/' + OWNER + '/' + REPO;
+  var RAW = 'https://raw.githubusercontent.com/' + OWNER + '/' + REPO + '/';
+
+  var FORM_TITLES = {
+    'TRS-6': 'Application for Refund',
+    'TRS-15': 'Designation of Beneficiary',
+    'TRS-18': 'Request for Estimate of Retirement Benefits',
+    'TRS-358': 'Change of Address Notification'
+  };
+
+  // What each test form is, and the verdict on the TRS manual scoresheet.
+  var META = {
+    'FN-000601': { form: 'TRS-6', desc: 'Blank refund application, nothing filled in', sheet: 'incomplete' },
+    'FN-000602': { form: 'TRS-6', desc: 'Marcus Henderson, refund paid by check', sheet: 'complete' },
+    'FN-000603': { form: 'TRS-6', desc: 'David Chen, refund by direct deposit', sheet: 'complete',
+      note: 'The scoresheet marks this complete, but the scan has no refund election checked and the account number is blank with direct deposit selected.' },
+    'FN-000604': { form: 'TRS-6', desc: 'Sofia Ramirez, direct rollover, member SSN blank', sheet: 'incomplete' },
+    'FN-001501': { form: 'TRS-15', desc: 'Blank beneficiary designation', sheet: 'incomplete' },
+    'FN-001502': { form: 'TRS-15', desc: 'James Carter, primary beneficiary SSN blank', sheet: 'incomplete' },
+    'FN-001503': { form: 'TRS-15', desc: 'Patricia Ramirez, fully completed', sheet: 'complete' },
+    'FN-001504': { form: 'TRS-15', desc: 'Michael Nguyen, member signature blank', sheet: 'incomplete' },
+    'FN-001801': { form: 'TRS-18', desc: 'Blank estimate request', sheet: 'incomplete' },
+    'FN-001802': { form: 'TRS-18', desc: 'James Carter, typed entries', sheet: 'complete',
+      note: 'The member’s date of birth is blank. Whether that makes the form incomplete depends on the TRS-18 date-of-birth rule.' },
+    'FN-001803': { form: 'TRS-18', desc: 'Michael Nguyen, handwritten entries', sheet: 'complete' },
+    'FN-001804': { form: 'TRS-18', desc: 'Bill Smith, mixed typed and handwritten, signature blank', sheet: 'incomplete' },
+    'FN-035801': { form: 'TRS-358', desc: 'Blank change of address', sheet: 'incomplete' },
+    'FN-035802': { form: 'TRS-358', desc: 'Bob Smith, change of address', sheet: 'complete' },
+    'FN-035803': { form: 'TRS-358', desc: 'James Carter, change of address', sheet: 'complete' },
+    'FN-035804': { form: 'TRS-358', desc: 'Michael Nguyen, SSN blank', sheet: 'incomplete' }
+  };
+
+  var lastBucket = {};
+  var lastLoad = 0;
+  var loading = false;
+  var btn = document.getElementById('refreshBtn');
+  var syncText = document.getElementById('syncText');
+  var notice = document.getElementById('notice');
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) { n.className = cls; }
+    if (text != null) { n.textContent = text; }
+    return n;
+  }
+
+  function getJSON(url) {
+    return fetch(url, { headers: { Accept: 'application/vnd.github+json' }, cache: 'no-store' })
+      .then(function (r) {
+        if (!r.ok) {
+          var limited = (r.status === 403 || r.status === 429) && r.headers.get('x-ratelimit-remaining') === '0';
+          var err = new Error(limited ? 'rate-limit' : ('GitHub returned ' + r.status));
+          err.reset = r.headers.get('x-ratelimit-reset');
+          throw err;
+        }
+        return r.json();
+      });
+  }
+
+  function timeAgo(iso) {
+    var s = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
+    if (s < 60) { return 'just now'; }
+    if (s < 3600) { return Math.round(s / 60) + ' min ago'; }
+    if (s < 86400) { return Math.round(s / 3600) + ' h ago'; }
+    return new Date(iso).toLocaleDateString();
+  }
+
+  // Group FN-xxxxxx-pN.jpg files into documents per folder.
+  function groupTree(entries) {
+    var out = { inbox: {}, complete: {}, incomplete: {} };
+    var PAGE = /^(FN-\d+)-p(\d+)\.jpe?g$/i;
+    entries.forEach(function (e) {
+      if (e.type !== 'blob') { return; }
+      var cut = e.path.lastIndexOf('/');
+      var dir = cut > -1 ? e.path.slice(0, cut) : '';
+      var name = e.path.slice(cut + 1);
+      var m = name.match(PAGE);
+      if (!m) { return; }
+      var bucket = dir === PATHS.inbox ? 'inbox' : dir === PATHS.complete ? 'complete' : dir === PATHS.incomplete ? 'incomplete' : null;
+      if (!bucket) { return; }
+      var id = m[1].toUpperCase();
+      (out[bucket][id] = out[bucket][id] || []).push({ path: e.path, page: +m[2] });
+    });
+    ['inbox', 'complete', 'incomplete'].forEach(function (b) {
+      Object.keys(out[b]).forEach(function (id) { out[b][id].sort(function (a, c) { return a.page - c.page; }); });
+    });
+    return out;
+  }
+
+  function card(id, bucket, pages, verdict, imgBase) {
+    var meta = META[id] || { form: '', desc: 'Form not in the test set', sheet: '' };
+    var art = el('article', 'doc');
+    art.dataset.id = id;
+
+    var a = el('a', 'thumb');
+    a.href = imgBase + pages[0].path;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    var img = el('img');
+    img.loading = 'lazy';
+    img.alt = 'Page 1 of ' + id;
+    img.src = imgBase + pages[0].path;
+    a.appendChild(img);
+    art.appendChild(a);
+
+    var body = el('div');
+    body.appendChild(el('p', 'doc-id', id));
+    var formType = (verdict && verdict.formType && FORM_TITLES[verdict.formType]) ? verdict.formType : meta.form;
+    body.appendChild(el('p', 'doc-form', formType ? formType + ' ' + (FORM_TITLES[formType] || '') : 'Unknown form'));
+    body.appendChild(el('p', 'doc-desc', meta.desc));
+
+    var pg = el('p', 'pages');
+    pages.forEach(function (p) {
+      var l = el('a', null, pages.length > 1 ? 'Page ' + p.page : 'Open scan');
+      l.href = imgBase + p.path; l.target = '_blank'; l.rel = 'noopener';
+      pg.appendChild(l);
+    });
+    body.appendChild(pg);
+
+    var chips = el('div', 'chips');
+    if (bucket === 'inbox') {
+      chips.appendChild(el('span', 'chip', 'Not checked yet'));
+      if (meta.sheet) { chips.appendChild(el('span', 'chip', 'Scoresheet: ' + meta.sheet)); }
+      body.appendChild(chips);
+      if (meta.note) { body.appendChild(el('p', 'line muted', meta.note)); }
+    } else {
+      chips.appendChild(el('span', 'chip ' + (bucket === 'complete' ? 'ok' : 'review'),
+        bucket === 'complete' ? 'Complete' : 'Needs review'));
+      if (verdict && verdict.confidence) { chips.appendChild(el('span', 'chip', 'Confidence ' + verdict.confidence)); }
+      var modelStatus = verdict && verdict.status;
+      if (meta.sheet && modelStatus) {
+        if (modelStatus === meta.sheet) {
+          chips.appendChild(el('span', 'chip', 'Matches scoresheet'));
+        } else {
+          chips.appendChild(el('span', 'chip flag', 'Scoresheet said ' + meta.sheet));
+        }
+      }
+      body.appendChild(chips);
+
+      if (!verdict) {
+        body.appendChild(el('p', 'line muted', 'Verdict file not found for this form.'));
+      } else {
+        if (verdict.status === 'complete' && bucket === 'incomplete') {
+          body.appendChild(el('p', 'line', 'The model found every field, but its confidence was ' +
+            (verdict.confidence || 'not high') + ', so a person checks it.'));
+        }
+        var missing = verdict.missingFields || [];
+        if (missing.length) {
+          var box = el('div', 'missing');
+          box.appendChild(el('h3', null, 'Missing fields'));
+          var ol = el('ol');
+          missing.forEach(function (f) { ol.appendChild(el('li', null, f)); });
+          box.appendChild(ol);
+          body.appendChild(box);
+        } else if (bucket === 'complete') {
+          body.appendChild(el('p', 'line', 'Every required field is filled.'));
+        }
+        if (meta.note && modelStatus && modelStatus !== meta.sheet) {
+          body.appendChild(el('p', 'line muted', meta.note));
+        }
+        var bits = [];
+        if (verdict.workItem) { bits.push(verdict.workItem.succeeded ? 'CXone work item created' : 'CXone work item failed'); }
+        else { bits.push('No CXone work item'); }
+        if (verdict.evaluatedAt) { bits.push('checked ' + timeAgo(verdict.evaluatedAt)); }
+        body.appendChild(el('p', 'line muted', bits.join(', ')));
+        if (verdict.notes) {
+          var d = el('details');
+          d.appendChild(el('summary', null, 'Model notes'));
+          d.appendChild(el('p', null, verdict.notes));
+          body.appendChild(d);
+        }
+      }
+    }
+    art.appendChild(body);
+
+    if (lastBucket[id] && lastBucket[id] !== bucket) { art.classList.add('moved'); }
+    return art;
+  }
+
+  function render(groups, verdicts, imgBase) {
+    ['inbox', 'complete', 'incomplete'].forEach(function (b) {
+      var list = document.getElementById('l-' + b);
+      var ids = Object.keys(groups[b]).sort();
+      document.getElementById('c-' + b).textContent = ids.length;
+      list.textContent = '';
+      if (!ids.length) {
+        list.appendChild(el('p', 'empty', b === 'inbox'
+          ? 'The inbox is empty. Every form has been checked. Type reset in the chat to start over.'
+          : 'No forms here yet. Type run in the chat to check the next three.'));
+      }
+      ids.forEach(function (id) { list.appendChild(card(id, b, groups[b][id], verdicts[b + ':' + id], imgBase)); });
+    });
+    var next = {};
+    ['inbox', 'complete', 'incomplete'].forEach(function (b) {
+      Object.keys(groups[b]).forEach(function (id) { next[id] = b; });
+    });
+    lastBucket = next;
+  }
+
+  // Shown when GitHub can't be read: the test set as published on this site.
+  function renderStatic() {
+    var groups = { inbox: {}, complete: {}, incomplete: {} };
+    Object.keys(META).forEach(function (id) {
+      var n = (META[id].form === 'TRS-6') ? 2 : 1;
+      groups.inbox[id] = [];
+      for (var p = 1; p <= n; p++) { groups.inbox[id].push({ path: id + '-p' + p + '.jpg', page: p }); }
+    });
+    render(groups, {}, '');
+  }
+
+  function load() {
+    if (loading) { return; }
+    loading = true;
+    btn.disabled = true;
+    btn.textContent = 'Refreshing';
+    var commit;
+    getJSON(API + '/commits?sha=' + BRANCH + '&per_page=1')
+      .then(function (list) {
+        commit = list[0];
+        return getJSON(API + '/git/trees/' + commit.sha + '?recursive=1')
+          .catch(function () { return getJSON(API + '/git/trees/' + BRANCH + '?recursive=1'); });
+      })
+      .then(function (tree) {
+        var groups = groupTree(tree.tree || []);
+        var imgBase = RAW + commit.sha + '/';
+        var jobs = [];
+        ['complete', 'incomplete'].forEach(function (b) {
+          Object.keys(groups[b]).forEach(function (id) {
+            jobs.push(fetch(imgBase + PATHS[b] + '/' + id + '.json', { cache: 'no-store' })
+              .then(function (r) { return r.ok ? r.json() : null; })
+              .catch(function () { return null; })
+              .then(function (v) { return [b + ':' + id, v]; }));
+          });
+        });
+        return Promise.all(jobs).then(function (pairs) {
+          var verdicts = {};
+          pairs.forEach(function (p) { verdicts[p[0]] = p[1]; });
+          render(groups, verdicts, imgBase);
+          notice.hidden = true;
+          syncText.textContent = '';
+          syncText.appendChild(el('b', null, 'Updated ' + new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })));
+          syncText.appendChild(document.createTextNode('. Repository last changed ' + timeAgo(commit.commit.author.date) + '.'));
+        });
+      })
+      .catch(function (err) {
+        renderStatic();
+        if (err.message === 'rate-limit') {
+          var when = err.reset ? new Date(err.reset * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) : 'later';
+          notice.textContent = 'GitHub allows this page 60 checks an hour from one network, and that limit is used up. Live bucket status returns at ' + when + '. Until then, this shows the full test set.';
+        } else {
+          notice.textContent = 'Couldn’t read the repository (' + err.message + '). This shows the full test set without bucket status. Try Refresh.';
+        }
+        notice.hidden = false;
+        syncText.textContent = 'Live status unavailable';
+      })
+      .then(function () {
+        loading = false;
+        lastLoad = Date.now();
+        btn.disabled = false;
+        btn.textContent = 'Refresh';
+      });
+  }
+
+  btn.addEventListener('click', load);
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && Date.now() - lastLoad > 15000) { load(); }
+  });
+  load();
+})();
+</script>
+</body>
+</html>

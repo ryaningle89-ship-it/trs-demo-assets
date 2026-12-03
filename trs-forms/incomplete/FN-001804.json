@@ -1,0 +1,25 @@
+{
+  "documentId": "FN-001804",
+  "formType": "TRS-18",
+  "status": "incomplete",
+  "confidence": "high",
+  "missingFields": [
+    "Date of Birth",
+    "Signature",
+    "Date"
+  ],
+  "ambiguousFields": [],
+  "notes": "Beneficiary is marked not a TRS member, so the beneficiary SSN is not required; struck-through names have handwritten replacements that count as filled.",
+  "queue": "Uncompleted Form Queue",
+  "routingReason": "Required fields are blank: Date of Birth; Signature; Date.",
+  "bucket": "incomplete",
+  "pages": [
+      "FN-001804-p1.jpg"
+    ],
+  "evaluatedAt": "2026-12-03T20:58:33.079Z",
+  "workItem": {
+      "succeeded": false,
+      "contactId": "",
+      "workItemId": "FN-001804-1796331513342"
+    }
+}

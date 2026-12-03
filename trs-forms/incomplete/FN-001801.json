@@ -1,0 +1,37 @@
+{
+  "documentId": "FN-001801",
+  "formType": "TRS-18",
+  "status": "incomplete",
+  "confidence": "high",
+  "missingFields": [
+    "Name",
+    "TRS Participant ID",
+    "Address (street, city, state, zip all present)",
+    "Phone Number",
+    "Date of Birth",
+    "Proposed retirement date - at least (a)",
+    "Retiring due to permanent disability - Yes or No checked",
+    "Whom do you plan to name as beneficiary at retirement",
+    "Beneficiary's relationship",
+    "Beneficiary's date of birth",
+    "Is the beneficiary a TRS member - Yes or No checked",
+    "Currently working for a TRS-covered employer - Yes or No checked",
+    "Title of the position most recently held",
+    "Signature",
+    "Date"
+  ],
+  "ambiguousFields": [],
+  "notes": "This is a blank TRS-18 template with no member entries; the beneficiary SSN is not required because the TRS member question is unanswered.",
+  "queue": "Uncompleted Form Queue",
+  "routingReason": "Required fields are blank: Name; TRS Participant ID; Address (street, city, state, zip all present); Phone Number; Date of Birth; Proposed retirement date - at least (a); Retiring due to permanent disability - Yes or No checked; Whom do you plan to name as beneficiary at retirement; Beneficiary's relationship; Beneficiary's date of birth; Is the beneficiary a TRS member - Yes or No checked; Currently working for a TRS-covered employer - Yes or No checked; Title of the position most recently held; Signature; Date.",
+  "bucket": "incomplete",
+  "pages": [
+      "FN-001801-p1.jpg"
+    ],
+  "evaluatedAt": "2026-12-03T20:55:24.646Z",
+  "workItem": {
+      "succeeded": true,
+      "contactId": "724090865730",
+      "workItemId": "FN-001801-1796331325048"
+    }
+}

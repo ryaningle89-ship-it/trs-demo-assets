@@ -1,0 +1,22 @@
+{
+  "documentId": "FN-000602",
+  "formType": "TRS-6",
+  "status": "complete",
+  "confidence": "high",
+  "missingFields": [],
+  "ambiguousFields": [],
+  "notes": "Refund and Check are selected, so the direct-deposit block is not required; the address is on a single line, and the PAID stamp over the seal does not affect the notary block.",
+  "queue": "Complete Form Queue",
+  "routingReason": "Every required field on the TRS-6 checklist is filled.",
+  "bucket": "complete",
+  "pages": [
+        "FN-000602-p1.jpg",
+        "FN-000602-p2.jpg"
+      ],
+  "evaluatedAt": "2026-12-16T16:10:48.830Z",
+  "workItem": {
+        "succeeded": true,
+        "contactId": "725125534569",
+        "workItemId": "FN-000602-1797437449123"
+      }
+}

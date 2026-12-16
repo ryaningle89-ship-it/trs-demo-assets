@@ -1,0 +1,25 @@
+{
+  "documentId": "FN-000603",
+  "formType": "TRS-6",
+  "status": "incomplete",
+  "confidence": "high",
+  "missingFields": [
+    "Section 2 - Refund election (neither Refund nor Direct Rollover is checked)",
+    "Account Number (Direct Deposit is selected but the account number boxes are empty)"
+  ],
+  "ambiguousFields": [],
+  "notes": "All other required fields on both pages are filled, including the Section 3 Direct Deposit box, which carries a mark, and the full notary block.",
+  "queue": "Uncompleted Form Queue",
+  "routingReason": "Required fields are blank: Section 2 - Refund election (neither Refund nor Direct Rollover is checked); Account Number (Direct Deposit is selected but the account number boxes are empty).",
+  "bucket": "incomplete",
+  "pages": [
+      "FN-000603-p1.jpg",
+      "FN-000603-p2.jpg"
+    ],
+  "evaluatedAt": "2026-12-16T22:55:44.302Z",
+  "workItem": {
+      "succeeded": true,
+      "contactId": "725443633014",
+      "workItemId": "FN-000603-1797461744594"
+    }
+}

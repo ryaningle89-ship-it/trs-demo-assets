@@ -1,0 +1,22 @@
+{
+  "documentId": "FN-000604",
+  "formType": "unknown_form",
+  "status": "incomplete",
+  "confidence": "low",
+  "missingFields": [],
+  "ambiguousFields": [],
+  "notes": "The validation service did not return readable JSON, so this document needs a human look.",
+  "queue": "Uncompleted Form Queue",
+  "routingReason": "The form could not be assessed reliably, so a human needs to check it.",
+  "bucket": "incomplete",
+  "pages": [
+        "FN-000604-p1.jpg",
+        "FN-000604-p2.jpg"
+      ],
+  "evaluatedAt": "2026-12-22T17:39:08.094Z",
+  "workItem": {
+        "succeeded": true,
+        "contactId": "725792157920",
+        "workItemId": "FN-000604-1797961148424"
+      }
+}
